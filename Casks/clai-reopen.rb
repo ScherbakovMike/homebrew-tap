@@ -1,9 +1,9 @@
 cask "clai-reopen" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.1"
-  sha256 arm:   "f70befdd1de92663dec1fa7d6eb5d5ab2a7d5918379b6a24d07e388f71e53dea",
-         intel: "9df4a3ba62657c06220869575aea13a82f4f2afc53bf9eff3ee96fb68ea03801"
+  version "0.6.2"
+  sha256 arm:   "3faf45eaa567cacd088ab9a792c36a71b4ff520df841890ec57d95c07b408395",
+         intel: "6a277e1cee6468833b2c5b0b9b7183ea91132bd0a0b08bc60d1fd35b797fbbe8"
 
   url "https://github.com/ScherbakovMike/clai-reopen/releases/download/v#{version}/clai-reopen-#{version}-macos-#{arch}.zip"
   name "clai-reopen"
